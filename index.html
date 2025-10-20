@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⚠️ MENSAGEM RECEBIDA</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Screen 1: Mensagem Recebida -->
+    <div class="screen active" id="screen1">
+        <div class="container">
+            <h1 class="glitch" data-text="⚠️ MENSAGEM RECEBIDA ⚠️">⚠️ MENSAGEM RECEBIDA ⚠️</h1>
+            
+            <div class="terminal-box">
+                <p>> NOVA NOTIFICAÇÃO</p>
+                <p>> REMETENTE: RAFA</p>
+                <p>> ASSUNTO: CONVOCAÇÃO</p>
+                <p class="urgent">> STATUS: URGENTE</p>
+            </div>
+
+            <div class="terminal-box mt">
+                <p class="loading">> CARREGANDO...</p>
+            </div>
+
+            <div class="message-box">
+                <p>Você acaba de receber uma mensagem.</p>
+                <p>Mas não é uma mensagem comum.<br>Não é mais um convite igual a todos os outros.</p>
+                <p class="highlight">É um convite para algo <strong>diferente</strong>.<br>Para sair da rotina. Da mesmice. Do automático.</p>
+            </div>
+
+            <button class="btn pulse-btn" onclick="next(2)">⚡ CONTINUAR</button>
+        </div>
+    </div>
+
+    <!-- Screen 2: Aviso -->
+    <div class="screen" id="screen2">
+        <div class="container">
+            <div class="warning-box">
+                <p class="warning-title">⚠️ MAS ATENÇÃO:</p>
+                <p>Este convite não é para qualquer um.<br>Não é para covardes.<br>Não é para medrosos.</p>
+                <p class="mt">Se você é do tipo que prefere a zona de conforto...<br>Se você não está pronto para desafios de verdade...<br>Se a palavra "coragem" te assusta...</p>
+                <p class="final-warning">...então <span class="red">pare de ler agora</span> e volte para sua rotina.</p>
+            </div>
+
+            <button class="btn pulse-btn" onclick="next(3)">🎮 AINDA ESTOU AQUI - AVANÇAR</button>
+        </div>
+    </div>
+
+    <!-- Screen 3: Ainda está aqui? -->
+    <div class="screen" id="screen3">
+        <div class="container">
+            <h2 class="big-title">Ainda está aqui?</h2>
+            <p class="subtitle">Então você tem o que é preciso.</p>
+            <p class="challenge mt">Agora seja <span class="gold">ousado o suficiente</span> para encarar o desconhecido e descobrir o que ele tem para te oferecer.</p>
+
+            <div class="icons">
+                <span>🎮</span><span>🎲</span><span>♟️</span>
+                <span>🕹️</span><span>👾</span><span>🎯</span>
+            </div>
+
+            <button class="btn" onclick="next(4)">⚡ AVANÇAR - ENCARAR O DESAFIO</button>
+        </div>
+    </div>
+
+    <!-- Screen 4: Loading -->
+    <div class="screen" id="screen4">
+        <div class="container">
+            <div class="terminal-box">
+                <p class="loading">> CARREGANDO DESAFIO...</p>
+                <p>> LEVEL 38 DESBLOQUEADO</p>
+                <p>> CONVOCAÇÃO ENVIADA</p>
+            </div>
+
+            <div class="progress-bar">
+                <div id="bar"></div>
+            </div>
+            <p class="percent" id="percent">0%</p>
+            <p id="msg">Verificando credenciais...</p>
+        </div>
+    </div>
+
+    <!-- Screen 5: Você foi selecionado -->
+    <div class="screen" id="screen5">
+        <div class="container">
+            <h1 class="glitch" data-text="VOCÊ FOI SELECIONADO">VOCÊ FOI SELECIONADO</h1>
+
+            <div class="message-box">
+                <p>A Rafa ativou o <span class="gold">LEVEL 38</span> e precisa de jogadores com coragem suficiente para enfrentar o que vem pela frente.</p>
+                <p class="mt">Este não é um evento comum.<br>Este é um <span class="purple">GAMEDAY</span>.</p>
+                <p class="big mt"><strong>Nesse jogo, só quem tem coragem encara e vence.</strong></p>
+            </div>
+
+            <button class="btn" onclick="next(6)">⚡ VER DETALHES DA MISSÃO</button>
+        </div>
+    </div>
+
+    <!-- Screen 6: Dados da Missão -->
+    <div class="screen" id="screen6">
+        <div class="container scroll">
+            <h2 class="section">📡 DADOS DA MISSÃO</h2>
+            <div class="terminal-box">
+                <p>> LOCAL: Salão de Festas Alphaville 2</p>
+                <p>> DATA: 02.11.2025</p>
+                <p>> HORA: 14h00 (não chegue atrasado!)</p>
+                <p>> DURAÇÃO: Até os fracos desistirem</p>
+                <p class="urgent">> DIFICULDADE: ████████░░ HARDCORE</p>
+            </div>
+
+            <h2 class="section">🎯 OBJETIVOS</h2>
+            <ul class="list">
+                <li>🎲 Sobreviver aos desafios de tabuleiro</li>
+                <li>⚡ Dominar as competições físicas</li>
+                <li>👑 Vencer a Boss Final (spoiler: sou eu)</li>
+                <li>🎮 Provar que você não é só conversa</li>
+            </ul>
+
+            <h3 class="reward-title">🏆 RECOMPENSA:</h3>
+            <ul class="list small">
+                <li>🍕 Aperitivos irresistíveis</li>
+                <li>😂 Risadas até a mandíbula travar</li>
+                <li>🎉 Diversão no modo MAX</li>
+                <li>🤝 Conexões reais e comunhão de verdade</li>
+                <li>📸 Memórias épicas pra vida toda</li>
+                <li>⚔️ Glória eterna + direito de dizer "EU ESTAVA LÁ"</li>
+            </ul>
+
+            <h2 class="section">⚙️ EQUIPAMENTO NECESSÁRIO</h2>
+            <div class="info-box">
+                <p class="equip">👕 MODO PERFORMANCE ATIVADO</p>
+                <p>Vista roupas confortáveis para correr, pular, mergulhar no jogo. Deixa o salto e roupa apertada em casa - aqui é pra <span class="gold">JOGAR DE VERDADE!</span></p>
+            </div>
+
+            <button class="btn" onclick="next(7)">⚡ CONTINUAR</button>
+        </div>
+    </div>
+
+    <!-- Screen 7: Aceitar Missão -->
+    <div class="screen" id="screen7">
+        <div class="container">
+            <h2 class="section">🔐 ACEITAR MISSÃO?</h2>
+            
+            <div class="message-box">
+                <p>Sua presença foi requisitada.<br>Mas só entre se tiver coragem de encarar.</p>
+                <p class="warning-title mt">⚠️ VAGAS LIMITADAS. SÓ OS CONFIRMADOS JOGAM.</p>
+            </div>
+
+            <button class="btn pulse-btn" onclick="next(8)">✅ ACEITO O DESAFIO</button>
+        </div>
+    </div>
+
+    <!-- Screen 8: Nome do Jogador -->
+    <div class="screen" id="screen8">
+        <div class="container">
+            <h2 class="section">👤 IDENTIFICAÇÃO DO JOGADOR</h2>
+            
+            <div class="message-box">
+                <p>Antes de prosseguir, precisamos saber quem está aceitando este desafio.</p>
+                <p class="highlight mt">Digite seu nome de batalha:</p>
+            </div>
+
+            <input type="text" id="playerName" class="input" placeholder="SEU NOME AQUI" maxlength="30">
+
+            <div class="terminal-box mt">
+                <p>> Ao aceitar, você concorda:</p>
+                <p>✓ Jogar com tudo</p>
+                <p>✓ Se divertir (não é opcional)</p>
+                <p>✓ Manter bom humor</p>
+                <p>✓ Trabalhar em equipe</p>
+                <p>✓ Dar risadas até doer</p>
+                <p>✓ Se entregar de verdade</p>
+                <p>✓ Não reclamar quando perder</p>
+                <p class="urgent">✓ Admitir que a Rafa é imbatível</p>
+            </div>
+
+            <button class="btn" onclick="confirmPlayer()">⚡ CONFIRMAR E AVANÇAR</button>
+        </div>
+    </div>
+
+    <!-- Screen 9: Final -->
+    <div class="screen" id="screen9">
+        <div class="container scroll">
+            <div class="skull">💀</div>
+            <h1 class="glitch red-glitch" data-text="VOCÊ ACEITOU. AGORA AGUENTA!">VOCÊ ACEITOU. AGORA AGUENTA!</h1>
+
+            <p class="player">Jogador: <span id="confirmedName" class="gold">DESCONHECIDO</span></p>
+
+            <div class="terminal-box">
+                <p class="urgent">> NOVAS FUNÇÕES DESBLOQUADAS:</p>
+                <p class="mt">⚡ Boss Final Liberado</p>
+                <p>⚡ Hardcore - Fracos Não Sobrevivem</p>
+                <p>⚡ Modo Coragem Ativado</p>
+                <p class="mt urgent">VOCÊ NÃO TEM MAIS VOLTA.</p>
+            </div>
+
+            <h2 class="section">💀 ÚLTIMA CHANCE</h2>
+            <div class="message-box">
+                <p>Você pode ignorar este convite.<br>Pode fingir que não viu.<br>Pode inventar uma desculpa.</p>
+                <p class="highlight mt"><strong>Ou pode provar do que você é feito.</strong></p>
+                <p class="big gold mt"><strong>Nesse jogo, só quem tem coragem encara e vence.</strong></p>
+                <p class="final">Pronto pra jogar?</p>
+                
+                <div class="quote-box">
+                    <p class="quote-text">"Você deve aprender as regras do jogo. E depois jogar melhor que todo mundo."</p>
+                    <p class="quote-author">— Albert Einstein</p>
+                </div>
+            </div>
+
+            <a href="https://chat.whatsapp.com/HioiWHn1HFNDoWK1uzMXup?mode=wwt" class="btn-whatsapp">
+                📱 ENTRAR NO GRUPO DO WHATSAPP
+            </a>
+
+            <div class="signature">
+                <p>Nos vemos no campo de batalha.</p>
+                <p class="boss">— Boss Rafa, Level 38 🎮</p>
+            </div>
+
+            <div class="terminal-box mt">
+                <p>> FIM DA TRANSMISSÃO</p>
+                <p>> AGUARDANDO NO GRUPO...</p>
+                <p>████████████░░░░ 75% CONCLUÍDO</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="scanline"></div>
+    
+    <!-- Audio Elements -->
+    <audio id="sound"><source src="https://assets.mixkit.co/active_storage/sfx/2571/2571-preview.mp3"></audio>
+    <audio id="alertSound"><source src="https://assets.mixkit.co/active_storage/sfx/2803/2803-preview.mp3"></audio>
+    <audio id="victorySound"><source src="https://assets.mixkit.co/active_storage/sfx/1435/1435-preview.mp3"></audio>
+    <audio id="bossMusic" loop><source src="boss-music.mp3"></audio>
+    
+    <script src="script.js"></script>
+</body>
+</html>
